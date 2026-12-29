@@ -1,0 +1,29 @@
+{
+  "name": "playwright-task-runner",
+  "version": "0.1.0",
+  "description": "A small Playwright-based task runner with locking, process supervision, log redaction and an optional server-side AI proxy.",
+  "type": "module",
+  "bin": {
+    "playwright-task-runner": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js run",
+    "cli": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "playwright",
+    "task-runner",
+    "automation",
+    "browser",
+    "supervisor",
+    "scheduler"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

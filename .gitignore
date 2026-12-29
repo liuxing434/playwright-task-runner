@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+auth-state.json
+storage-state.json
+profile/
+user-data/
+vcache/
+locks/
+*.log
+*.out
+*.png
+coverage/
+dist/
+backup*/
+*.zip
